@@ -1,4 +1,4 @@
-## Thirst-Was-Tweaked Wiki
+## Thirst-Was-Tweaked
 
 * English
   * [ThirstAPI](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI#thirstapi-documentation)
