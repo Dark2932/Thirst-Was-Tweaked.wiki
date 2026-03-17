@@ -1,4 +1,4 @@
-## Thirst Was Tweaked
+## Thirst-Was-Tweaked Wiki
 
 * [简体中文]()
   * 1
