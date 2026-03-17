@@ -9,8 +9,6 @@
 - [Item Setting Checks](#item-setting-checks)
 - [Value Getters](#value-getters)
 
----
-
 ## Drinking Operations
 
 ### Drink ItemStack
@@ -47,8 +45,6 @@ Regardless of the `quenchThirstWhenDebuffed` option in `common.toml` or whether 
 public static void drinkBypassEffect(Player player, int thirst, int quenched, int purity)
 ```
 
----
-
 ## Status Adjustment
 
 ### Add Exhaustion
@@ -60,8 +56,6 @@ You can install the **AppleSkin** mod to visualize this value.
 ```java
 public static void addExhaustion(Player player, float value)
 ```
-
----
 
 ## Item Setting Checks
 
@@ -97,8 +91,6 @@ Checks if the item has a defined water purity level.
 public static boolean hasPurity(ItemStack stack)
 ```
 
----
-
 ## Value Getters
 
 ### Get Thirst Restoration Value
@@ -125,8 +117,6 @@ Retrieves the purity level of the item stack. If undefined, it returns the defau
 public static int getPurity(ItemStack stack)
 ```
 
----
-
 ## Appendix: Purity Level Reference
 
 - **0**: Dirty - Default `30%` chance to trigger Hydratoxin.
@@ -146,8 +136,6 @@ public static int getPurity(ItemStack stack)
 - [状态调整](#状态调整)
 - [物品属性检查](#物品属性检查)
 - [数值获取](#数值获取)
-
----
 
 ## 饮用操作
 
@@ -185,8 +173,6 @@ public static void drink(Player player, int thirst, int quenched, int purity)
 public static void drinkBypassEffect(Player player, int thirst, int quenched, int purity)
 ```
 
----
-
 ## 状态调整
 
 ### 增加消耗值
@@ -198,8 +184,6 @@ public static void drinkBypassEffect(Player player, int thirst, int quenched, in
 ```java
 public static void addExhaustion(Player player, float value)
 ```
-
----
 
 ## 物品属性检查
 
@@ -235,8 +219,6 @@ public static boolean canDrink(ItemStack stack)
 public static boolean hasPurity(ItemStack stack)
 ```
 
----
-
 ## 数值获取
 
 ### 获取口渴恢复值
@@ -262,8 +244,6 @@ public static int getQuenched(ItemStack stack)
 ```java
 public static int getPurity(ItemStack stack)
 ```
-
----
 
 ## 附录：纯净度等级参考
 
