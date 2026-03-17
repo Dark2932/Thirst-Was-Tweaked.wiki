@@ -4,10 +4,10 @@
 
 ## Contents
 
-- [[Drinking Operations](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#drinking-operations)](#drinking-operations)
-- [[Status Adjustment](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#status-adjustment)](#status-adjustment)
-- [[Item Setting Checks](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#Item%20Setting%20Checks)](#Item Setting Checks)
-- [[Value Getters](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#Value%20Getters)](#Value Getters)
+- [Drinking Operations](#drinking-operations)
+- [Status Adjustment](#status-adjustment)
+- [Item Setting Checks](#item-setting-checks)
+- [Value Getters](#value-getters)
 
 ---
 
