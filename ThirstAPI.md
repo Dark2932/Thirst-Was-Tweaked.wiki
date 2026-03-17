@@ -4,10 +4,10 @@
 
 ## 目录
 
-- [[饮用操作](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/_new?wiki%5Bname%5D=_Footer#%E9%A5%AE%E7%94%A8%E6%93%8D%E4%BD%9C)](#饮用操作)
-- [[状态调整](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/_new?wiki%5Bname%5D=_Footer#%E7%8A%B6%E6%80%81%E8%B0%83%E6%95%B4)](#状态调整)
-- [[物品属性检查](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/_new?wiki%5Bname%5D=_Footer#%E7%89%A9%E5%93%81%E5%B1%9E%E6%80%A7%E6%A3%80%E6%9F%A5)](#物品属性检查)
-- [[数值获取](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/_new?wiki%5Bname%5D=_Footer#%E6%95%B0%E5%80%BC%E8%8E%B7%E5%8F%96)](#数值获取)
+- [饮用操作](#饮用操作)
+- [状态调整](#状态调整)
+- [物品属性检查](#物品属性检查)
+- [数值获取](#数值获取)
 
 ---
 
@@ -17,7 +17,7 @@
 
 使玩家饮用指定的物品堆。
 
-**注：**此方法默认不会消耗物品，你可以调用`ItemStack$shrink`方法来实现物品消耗。
+**注：** 此方法默认不会消耗物品，你可以调用`ItemStack$shrink`方法来实现物品消耗。
 
 ```java
 public static void drink(Player player, ItemStack stack)
