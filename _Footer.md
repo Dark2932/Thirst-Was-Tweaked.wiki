@@ -1,1 +1,0 @@
-[ThirstAPI](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI)
