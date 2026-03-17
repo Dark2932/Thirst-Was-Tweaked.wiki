@@ -1,3 +1,141 @@
+# ThirstAPI Documentation
+
+`ThirstAPI` is the core API class provided by the **Thirst Was Tweaked** mod. This class encapsulates methods related to modifying <u>**Hydration**</u> or **<u>Thirst</u>**, **Quenched** and **<u>Purity</u>**, allowing developers to make centralized calls.
+
+## Contents
+
+- [[Drinking Operations](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#drinking-operations)](#drinking-operations)
+- [[Status Adjustment](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#status-adjustment)](#status-adjustment)
+- [[Item Setting Checks](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#Item%20Setting%20Checks)](#Item Setting Checks)
+- [[Value Getters](https://github.com/Dark2932/Thirst-Was-Tweaked/wiki/ThirstAPI/_edit#Value%20Getters)](#Value Getters)
+
+---
+
+## Drinking Operations
+
+### Drink ItemStack
+
+Makes the player drink a specific item stack.
+
+**Note:** This method does not consume the item by default. You can call the `ItemStack#shrink` method to handle item consumption.
+
+```java
+public static void drink(Player player, ItemStack stack)
+```
+
+### Add Specific Values
+
+Increases the player's thirst and quenched values. The default purity is 3 (Purified).
+
+```java
+public static void drink(Player player, int thirst, int quenched)
+```
+
+### Add Specific Values with Purity
+
+Increases the player's thirst and quenched values, and determines the probability of applying negative effects based on the purity level.
+
+```java
+public static void drink(Player player, int thirst, int quenched, int purity)
+```
+
+### Force Add Values (Bypass Config)
+
+Regardless of the `quenchThirstWhenDebuffed` option in `common.toml` or whether the player has "Hydratoxin", this method forces the addition of thirst values and will not cancel drinking due to negative effects.
+
+```java
+public static void drinkBypassEffect(Player player, int thirst, int quenched, int purity)
+```
+
+---
+
+## Status Adjustment
+
+### Add Exhaustion
+
+Adds thirst exhaustion to the player. When this value reaches its peak, it causes the thirst level to decrease.
+
+You can install the **AppleSkin** mod to visualize this value.
+
+```java
+public static void addExhaustion(Player player, float value)
+```
+
+---
+
+## Item Setting Checks
+
+### Is Pure Drink
+
+Checks if the item is defined as a drink and **does not** have food properties (e.g. Water Bottle).
+
+```java
+public static boolean isDrink(ItemStack stack)
+```
+
+### Is Drinkable Food
+
+Checks if the item is defined as a drink with food properties (e.g. Apple).
+
+```java
+public static boolean isDrinkableFood(ItemStack stack)
+```
+
+### Can Drink
+
+Checks if the item can restore thirst and has a use duration.
+
+```java
+public static boolean canDrink(ItemStack stack)
+```
+
+### Has Purity
+
+Checks if the item has a defined water purity level.
+
+```java
+public static boolean hasPurity(ItemStack stack)
+```
+
+---
+
+## Value Getters
+
+### Get Thirst Restoration Value
+
+Retrieves the thirst value that the item stack can restore.
+
+```java
+public static int getThirst(ItemStack stack)
+```
+
+### Get Quenched Restoration Value
+
+Retrieves the quenched (saturation) value that the item stack can restore.
+
+```java
+public static int getQuenched(ItemStack stack)
+```
+
+### Get Purity Level
+
+Retrieves the purity level of the item stack. If undefined, it returns the default purity from `common.toml`.
+
+```java
+public static int getPurity(ItemStack stack)
+```
+
+---
+
+## Appendix: Purity Level Reference
+
+- **0**: Dirty - Default `30%` chance to trigger Hydratoxin.
+- **1**: Slightly Dirty - Default `18%` chance to trigger Hydratoxin.
+- **2**: Acceptable - Default `5%` chance to trigger Hydratoxin.
+- **3**: Purified - Safe, no negative effects.
+
+---
+
 # ThirstAPI 使用文档
 
 `ThirstAPI` 是 **Thirst Was Tweaked** 模组提供的API类，此类对修改口渴值（Hydration | Thirst）、饱水度（Quenched）以及纯净度（Purity）的相关方法进行了封装，以便开发者进行集中调用。
