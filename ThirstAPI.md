@@ -1,4 +1,4 @@
-# ThirstAPI Documentation
+# English
 
 `ThirstAPI` is the core API class provided by the **Thirst Was Tweaked** mod. This class encapsulates methods related to modifying <u>**Hydration**</u> or **<u>Thirst</u>**, **Quenched** and **<u>Purity</u>**, allowing developers to make centralized calls.
 
@@ -126,7 +126,7 @@ public static int getPurity(ItemStack stack)
 
 ---
 
-# ThirstAPI 使用文档
+# 简体中文
 
 `ThirstAPI` 是 **Thirst Was Tweaked** 模组提供的API类，此类对修改口渴值（Hydration | Thirst）、饱水度（Quenched）以及纯净度（Purity）的相关方法进行了封装，以便开发者进行集中调用。
 
