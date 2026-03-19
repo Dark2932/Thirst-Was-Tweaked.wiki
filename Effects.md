@@ -32,7 +32,7 @@ During the period when the player has the Hydratoxin effect, thirst and quenched
 
 # 简体中文
 
-本模组添加了一些药水效果，用于丰富玩家对 **Thirst Was Taken **模组的体验。
+本模组添加了一些药水效果，用于丰富玩家对 **Thirst Was Taken** 模组的体验。
 
 ## 目录
 
