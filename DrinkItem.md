@@ -5,7 +5,7 @@
 ## Contents
 
 - [Code Examples](#code-examples)
-- [DrinkItemManager](#drinkitemmanager-1)
+- [DrinkItemManager](#drinkitemmanager)
 - [Appendix](#appendix)
 
 ## Code Examples
@@ -95,7 +95,7 @@ If the item also has food properties with effects defined in its `FoodProperties
 ## 目录
 
 - [代码示例](#代码示例)
-- [DrinkItemManager](#drinkitemmanager)
+- [DrinkItemManager](#drinkitemmanager-1)
 - [附录](#附录)
 
 ## 代码示例
